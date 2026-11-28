@@ -247,8 +247,8 @@ body {
 .info-cards {
   position: absolute;
   z-index: 5;
-  left: 8%;
-  bottom: 6%;
+  left: 3%;
+  bottom: 4%;
   display: flex;
   align-items: flex-end;
   gap: 12px;
@@ -341,8 +341,8 @@ body {
 .persona {
   position: absolute;
   z-index: 3;
-  right: 6px;
-  bottom: 4px;
+  right: -26px;
+  bottom: -26px;
   display: flex;
   align-items: center;
   gap: 12px;
@@ -388,7 +388,7 @@ body {
   .view-all { width: 215px; height: 70px; }
   .socials { right: 16px; }
   .socials a { width: 42px; height: 42px; }
-  .info-cards { left: 8%; bottom: 6%; gap: 10px; }
+  .info-cards { left: 2.5%; bottom: 3%; gap: 10px; }
   .mini-card { width: clamp(102px, 10vw, 124px); height: clamp(104px, 10vw, 124px); padding: 11px; }
   .mini-card__value { font-size: clamp(19px, 2vw, 24px); }
   .mini-card__meta { font-size: 11px; }
@@ -397,7 +397,7 @@ body {
   .glass-card__body { font-size: 10px; }
   .feature-card { width: clamp(380px, 42vw, 510px); height: clamp(205px, 18vw, 235px); padding: clamp(20px, 2vw, 30px); }
   .feature-card h2 { font-size: clamp(16px, 1.7vw, 20px); }
-  .persona { right: 6px; bottom: 4px; width: clamp(225px, 23vw, 270px); height: clamp(70px, 7vw, 82px); padding: 10px 14px; }
+  .persona { right: -18px; bottom: -18px; width: clamp(225px, 23vw, 270px); height: clamp(70px, 7vw, 82px); padding: 10px 14px; }
   .persona__avatar { width: 40px; height: 40px; }
   .section { padding: 56px 30px; }
   .species-grid { grid-template-columns: repeat(2, 1fr); }
@@ -452,7 +452,7 @@ body {
   }
   .feature-card h2 { max-width: 100%; font-size: 18px; }
   .feature-card p { max-width: 240px; }
-  .persona { right: 12px; bottom: 12px; width: min(270px, calc(100% - 24px)); height: 76px; }
+  .persona { right: 12px; bottom: -20px; width: min(270px, calc(100% - 24px)); height: 76px; }
 
   .socials {
     position: relative;
