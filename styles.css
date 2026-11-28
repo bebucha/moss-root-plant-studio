@@ -50,8 +50,8 @@ body {
 .hero {
   position: relative;
   min-height: 100vh;
-  background-color: #9fb3a4;
-  background-image: url("assets/Green background.jpg");
+  background-color: #d9bc98;
+  background-image: url("assets/hero-background.jpg");
   background-size: cover;
   background-position: center 55%;
   background-repeat: no-repeat;
